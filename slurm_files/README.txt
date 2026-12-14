@@ -1,0 +1,1 @@
+This folder will hold the slurm files used to run automated tasks on NCSA OnDemand.
